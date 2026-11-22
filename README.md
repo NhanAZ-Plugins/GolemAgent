@@ -17,8 +17,8 @@ apply `golem-0.7.0.patch`, and build both PHAR files:
 git clone https://github.com/achedon12/golem.git .local/golem-build/runtime
 git -C .local/golem-build/runtime checkout --detach 18c86ea25b1d67fa9ceb6079c46ade2f8f99fc31
 $patch = (Resolve-Path golem-0.7.0.patch).Path
-git -C .local/golem-build/runtime apply --check $patch
-git -C .local/golem-build/runtime apply $patch
+git -C .local/golem-build/runtime apply --check --ignore-whitespace $patch
+git -C .local/golem-build/runtime apply --ignore-whitespace $patch
 php -d phar.readonly=0 .local/golem-build/runtime/.github/scripts/build-phar.php .local/golem-build/Golem.phar
 php -d phar.readonly=0 build.php .local/golem-build/GolemAgent.phar
 ```
