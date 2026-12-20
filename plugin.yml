@@ -1,7 +1,7 @@
 name: GolemAgent
 main: BedrockDebugProxy\GolemAgent\Agent
 src-namespace-prefix: BedrockDebugProxy\GolemAgent
-version: 0.2.0
+version: 0.2.1
 api: 5.0.0
 depend: [Golem]
 description: Server-side simulated-player companion for disposable PocketMine-MP and Axolotl-PM development servers.
